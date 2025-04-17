@@ -1,7 +1,7 @@
 
-# Context
+# Twinkle
 
-Context is a Java library for creating advanced user interfaces inside a console window
+Twinkle is a Java library for creating advanced text-based user interfaces.
 
 This is a very early proof of concept, nothing to see here (yet)
 
@@ -18,7 +18,7 @@ mvn clean package
 To see a simple demo of panels being drawn randomly on the screen, run the following command:
 
 ```bash
-java -cp target/context-1.0-SNAPSHOT.jar <example_class>
+java -cp target/twinkle-1.0-SNAPSHOT.jar <example_class>
 ```
 
 Where `<example_class>` is one of the following:
