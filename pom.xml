@@ -15,7 +15,7 @@
 
         <version.jline>3.30.3</version.jline>
 
-        <spotless.version>2.44.4</spotless.version>
+        <spotless.version>2.46.1</spotless.version>
         <google-java-format.version>1.22.0</google-java-format.version>
     </properties>
 
